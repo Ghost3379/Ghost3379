@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓Certified Electronics Technician<br>👯 Always open for collaboration on Electronics & Software Projects!<br>🌱 I’m currently learning emotions & relationships🫠<br>💬 Ask me all about electronics<br>⚙️ Tech Stack:  µC | Embedded hardware | Analysis & Troubleshooting | CAD & ECAD<br>⚡ Fun fact: I'm a GEEK, not a NERD.<br><br>🦇My personal Web Project: https://oracle-network.tech/
+🎓Certified Electronics Technician<br>👯 Always open for collaboration on Electronics & Software Projects!<br>🌱 I’m currently learning emotions & relationships🫠<br>💬 Ask me all about electronics<br>⚙️ Tech Stack:  µC | Embedded hardware | Analysis & Troubleshooting | CAD & ECAD<br><br>🦇My personal Web Project: https://oracle-network.tech/
 
 
 ## 🌐 Socials:
